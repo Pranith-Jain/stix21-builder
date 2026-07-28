@@ -4,7 +4,7 @@
 
 STIX 2.1 bundle builder. Given a feed item plus extracted entities, emit a strict, deterministic, importable STIX 2.1 bundle — plus a flat denormalized view for direct UI rendering.
 
-Originally built for the threat-intel platform at [pranithjain.com](https://pranithjain.com), extracted here for general reuse.
+Originally built for the threat-intel platform at [pranithjain.qzz.io](https://pranithjain.qzz.io), extracted here for general reuse.
 
 ## Install
 
